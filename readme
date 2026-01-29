@@ -1,0 +1,4 @@
+dmd_ringdown is DMD version for estimating system eigenvalues 
+and their respective amplitudes from output data.
+The system identified has no control inputs and is excited by 
+unknown initial conditions.
